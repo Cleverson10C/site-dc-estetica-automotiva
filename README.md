@@ -23,6 +23,14 @@ Site institucional para a D&C Estética Automotiva, desenvolvido com **Python, F
 ```text
 .
 ├── app.py                  # Aplicação Flask e rotas
+├── build_static.py         # Gera os arquivos estáticos para o GitHub Pages
+├── index.html              # Página inicial estática publicada no GitHub Pages
+├── servicos/
+│   └── index.html
+├── sobre-nos/
+│   └── index.html
+├── contato/
+│   └── index.html
 ├── requirements.txt        # Dependências Python
 ├── render.yaml             # Configuração de deploy no Render
 ├── .gitignore              # Arquivos locais ignorados pelo Git
@@ -95,6 +103,19 @@ Abra `http://127.0.0.1:8000` no navegador. Para desenvolvimento com recarga auto
 O arquivo `render.yaml` configura o build com `pip install -r requirements.txt` e inicia o site com Uvicorn na porta fornecida pelo Render. No painel do Render, crie um **Blueprint** apontando para o repositório GitHub deste projeto para aplicar essa configuração.
 
 O `.gitignore` exclui ambientes virtuais, caches, arquivos `.env` e dados locais. Templates, CSS e imagens necessários ao site permanecem incluídos no deploy.
+
+## Publicar no GitHub Pages
+
+O GitHub Pages serve arquivos estáticos e não executa Flask. Para gerar o site a partir dos templates, instale as dependências e execute:
+
+```bash
+pip install -r requirements.txt
+python build_static.py
+```
+
+O comando gera `index.html` na raiz e páginas estáticas em `servicos/`, `sobre-nos/` e `contato/`, preservando os templates Flask como fonte. Depois, envie os arquivos gerados ao GitHub e, nas configurações do repositório, em **Settings → Pages**, selecione **Deploy from a branch**, a branch `main` e a pasta `/ (root)`.
+
+Sempre execute novamente `python build_static.py` depois de alterar templates ou conteúdo antes de publicar. As imagens e o CSS são servidos diretamente da pasta `static/`.
 
 ## Contato e agendamento
 
