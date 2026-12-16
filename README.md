@@ -1,8 +1,16 @@
-# D&C Estética Automotiva
+# 🚘 D&C Estética Automotiva
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-22272E?style=for-the-badge&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-527866?style=for-the-badge)
+
+## 📋 Sobre o projeto
 
 Site institucional para a D&C Estética Automotiva, desenvolvido com **Python, Flask, HTML e CSS**. A aplicação Flask pode ser servida por ASGI usando **Uvicorn** com o adaptador **asgiref**.
 
-## Tecnologias
+## 🛠️ Tecnologias
 
 - **Python e Flask:** executam o servidor e definem as rotas que exibem cada página.
 - **Uvicorn e asgiref:** permitem servir a aplicação Flask WSGI através de um servidor ASGI.
@@ -18,7 +26,7 @@ Site institucional para a D&C Estética Automotiva, desenvolvido com **Python, F
 | Sobre nós | `/sobre-nos` | Apresentação da empresa, seus cuidados e compromisso com o cliente. |
 | Contato | `/contato` | Acesso ao WhatsApp da equipe e ao endereço no mapa. |
 
-## Estrutura do projeto
+## 🗂️ Estrutura do projeto
 
 ```text
 .
@@ -45,12 +53,12 @@ Site institucional para a D&C Estética Automotiva, desenvolvido com **Python, F
     └── imagens/            # Imagens utilizadas nas páginas
 ```
 
-## Requisitos
+## 📦 Requisitos
 
 - Python 3.9 ou superior.
 - `pip`, o instalador de pacotes do Python.
 
-## Instalação e execução
+## ⚙️ Instalação e execução
 
 No terminal, dentro da pasta do projeto:
 
@@ -98,13 +106,13 @@ uvicorn app:asgi_app --host 0.0.0.0 --port 8000
 
 Abra `http://127.0.0.1:8000` no navegador. Para desenvolvimento com recarga automática, acrescente `--reload` ao comando. A opção `--host 0.0.0.0` permite receber conexões externas quando o ambiente de hospedagem liberar a porta configurada.
 
-## Deploy no Render
+## 🌐 Deploy no Render
 
 O arquivo `render.yaml` configura o build com `pip install -r requirements.txt` e inicia o site com Uvicorn na porta fornecida pelo Render. No painel do Render, crie um **Blueprint** apontando para o repositório GitHub deste projeto para aplicar essa configuração.
 
 O `.gitignore` exclui ambientes virtuais, caches, arquivos `.env` e dados locais. Templates, CSS e imagens necessários ao site permanecem incluídos no deploy.
 
-## Publicar no GitHub Pages
+## 🌐 Publicar no GitHub Pages
 
 O GitHub Pages serve arquivos estáticos e não executa Flask. Para gerar o site a partir dos templates, instale as dependências e execute:
 
@@ -117,6 +125,14 @@ O comando gera `index.html` na raiz e páginas estáticas em `servicos/`, `sobre
 
 Sempre execute novamente `python build_static.py` depois de alterar templates ou conteúdo antes de publicar. As imagens e o CSS são servidos diretamente da pasta `static/`.
 
-## Contato e agendamento
+## 🔗 Contato e agendamento
 
 A página `/contato` oferece acesso direto ao WhatsApp da equipe e ao endereço no mapa. Os botões de agendamento do site direcionam para essa página.
+
+## 👨‍💻 Desenvolvedor
+
+**Cleverson dos Passos**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
