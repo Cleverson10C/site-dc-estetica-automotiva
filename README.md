@@ -1,5 +1,10 @@
 # 🚘 D&C Estética Automotiva
 
+<p align="center">
+  <a href="docs/images/estetica.webp"><img src="docs/images/estetica.webp" alt="Página inicial do site D&amp;C Estética Automotiva" width="47%"></a>
+  <a href="docs/images/estetica-celular.webp"><img src="docs/images/estetica-celular.webp" alt="Página inicial da D&amp;C Estética Automotiva no celular" width="24%"></a>
+</p>
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-22272E?style=for-the-badge&logo=flask&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
