@@ -43,28 +43,31 @@ O Flask e o Jinja compartilham o layout entre as páginas. O projeto também inc
 ## 🗂️ Estrutura do projeto
 
 ```text
-.
-├── app.py                  # Aplicação Flask e rotas
-├── build_static.py         # Gera os arquivos estáticos para o GitHub Pages
-├── index.html              # Página inicial estática publicada no GitHub Pages
-├── servicos/
-│   └── index.html
-├── sobre-nos/
-│   └── index.html
-├── contato/
-│   └── index.html
-├── requirements.txt        # Dependências Python
-├── render.yaml             # Configuração de deploy no Render
-├── .gitignore              # Arquivos locais ignorados pelo Git
-├── templates/
-│   ├── base.html           # Layout compartilhado e navegação
-│   ├── index.html          # Página inicial
-│   ├── services.html        # Página Serviços
-│   ├── about.html          # Página Sobre nós
-│   └── contact.html        # Página Contato
-└── static/
-    ├── style.css           # Estilos do site
-    └── imagens/            # Imagens utilizadas nas páginas
+site-dc-estetica-automotiva/
+├── app.py             # Aplicação Flask e rotas do site
+├── build_static.py    # Renderiza as páginas para hospedagem estática
+├── index.html         # Página inicial estática
+├── servicos/          # Pasta da página estática de serviços
+│   └── index.html     # Vitrine de serviços automotivos
+├── sobre-nos/         # Pasta da página institucional estática
+│   └── index.html     # Apresentação da empresa
+├── contato/           # Pasta da página estática de contato
+│   └── index.html     # Informações de atendimento e localização
+├── templates/         # Páginas-fonte usadas pelo Flask
+│   ├── base.html      # Layout compartilhado e navegação
+│   ├── index.html     # Modelo da página inicial
+│   ├── services.html  # Modelo da página de serviços
+│   ├── about.html     # Modelo da página Sobre nós
+│   └── contact.html   # Modelo da página Contato
+├── static/            # Arquivos públicos do site
+│   ├── style.css      # Estilos e regras de responsividade
+│   └── imagens/       # Fotografias e logotipo exibidos nas páginas
+├── docs/              # Arquivos de apoio à documentação
+│   └── images/        # Capturas do site para o README
+├── requirements.txt   # Dependências Python
+├── render.yaml        # Configuração de publicação no Render
+├── .gitignore         # Arquivos locais ignorados pelo Git
+└── README.md          # Documentação do projeto
 ```
 
 ## 📦 Requisitos
