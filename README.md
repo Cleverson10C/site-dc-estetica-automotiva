@@ -13,7 +13,16 @@
 
 ## 📋 Sobre o projeto
 
-Site institucional para a D&C Estética Automotiva, desenvolvido com **Python, Flask, HTML e CSS**. A aplicação Flask pode ser servida por ASGI usando **Uvicorn** com o adaptador **asgiref**.
+O **D&C Estética Automotiva** é um site institucional para apresentar serviços de cuidado automotivo e facilitar o primeiro contato de pessoas interessadas, especialmente no celular.
+
+### Como funciona na prática
+
+1. O visitante pode conhecer a empresa, consultar a página de serviços e encontrar os canais de contato.
+2. A página de contato reúne as opções de atendimento e direciona o visitante ao WhatsApp ou ao mapa para localizar a empresa.
+
+### Como o projeto é construído
+
+O Flask e o Jinja compartilham o layout entre as páginas. O projeto também inclui um script que exporta as rotas como HTML estático para hospedagem.
 
 ## 🛠️ Tecnologias
 
